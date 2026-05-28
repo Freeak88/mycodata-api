@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+dataset/mycoremediation_grobid_raw.csv
+dataset/mycoremediation_validated.csv
+dataset/mycoremediation_clean.csv
+dataset/mycoremediation_raw.csv
